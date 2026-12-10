@@ -1376,3 +1376,19 @@
         padding: 56px 20px !important;
     }
 }
+
+/* "View code" link on project and app cards */
+.card-code-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--cobalt);
+    text-decoration: none;
+}
+.card-code-link:hover,
+.card-code-link:focus-visible {
+    text-decoration: underline;
+}
